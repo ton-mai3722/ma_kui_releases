@@ -2,6 +2,23 @@
 
 All notable changes to this project will be documented in this file.
 
+## [3.0.1+32] - 2026-12-21
+
+### Added
+- **4-Step Registration Flow**:
+    - แยกขั้นตอนการสมัครสมาชิกเป็น 4 ขั้นตอน (อีเมล → ยืนยัน OTP → ข้อมูลส่วนตัว → ข้อตกลง) พร้อมเช็กอีเมลซ้ำและ Username ไม่ซ้ำ
+    - เพิ่มการเลือกวันเดือนปีเกิดสไตล์ Liquid Glass (`AppDatePicker`) พร้อมจำกัดอายุมากกว่า 13 ปี
+- **IG-Style Follow & Mutual Friend System**:
+    - ระบบติดตาม/ผู้ติดตามแบบ IG (นับเป็นเพื่อนเมื่อฟอลกลับทั้งสองฝ่าย) และรองรับการดูโพสต์สาธารณะบนหน้าโปรไฟล์โดยไม่ต้องเป็นเพื่อน
+- **Real-Time FCM Push Notifications**:
+    - ส่ง Push Notification ผ่าน Backend (`m-chat-back-end`) เมื่อมีการติดตาม, ถูกใจ หรือแสดงความคิดเห็น พร้อมกดแจ้งเตือนเพื่อเปิดหน้าโปรไฟล์หรือโพสต์ได้ทันที
+
+### Changed
+- **UI & UX Refinements**:
+    - ปรับโฉมหน้าแจ้งเตือน (`NotificationScreen`) พร้อม Pull-to-Refresh และปุ่มอ่านทั้งหมด
+    - ปรับหน้า `PostDetailScreen`, `SplashScreen` และ `SearchScreen` (แสดง `@username` ด้านบน / `name` ด้านล่าง)
+    - เพิ่ม `FocusNode` และระบบ unfocus อัตโนมัติเมื่อแตะนอกช่องกรอก
+
 ## [3.0.0+31] - 2026-09-18
 
 ### Added
